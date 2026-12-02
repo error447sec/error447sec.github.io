@@ -63,6 +63,11 @@ export const profileConfig: ProfileConfig = {
 			url: "https://github.com/error447sec",
 		},
 		{
+			name: "LinkedIn",
+			icon: "fa6-brands:linkedin",
+			url: "https://www.linkedin.com/in/pedro-jose-hernandez-gazquez/",
+		},
+		{
 			name: "X",
 			icon: "fa6-brands:x-twitter",
 			url: "https://x.com/error447_",
