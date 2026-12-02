@@ -1,9 +1,21 @@
-# About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
+# Sobre mí
 
-::github{repo="saicaca/fuwari"}
+Soy Pedro, y estoy haciendo la transición hacia la ciberseguridad de forma autodidacta.
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+Mi objetivo es empezar como **analista SOC N1** y, con el tiempo, crecer hacia el **pentesting**.
+
+## Qué encontrarás aquí
+
+- **Writeups de mis laboratorios:** máquinas que monto yo mismo en Docker y en mi servidor Proxmox, en redes aisladas. Cada uno explicado paso a paso: qué hice, por qué y qué aprendí.
+- **Apuntes:** redes, Linux, Nmap y todo lo que voy aprendiendo en el camino hacia el eJPT.
+
+## En qué estoy ahora
+
+- Preparando la certificación **eJPT**.
+- **OverTheWire Bandit**, hasta el nivel 27.
+- Laboratorio casero con **Proxmox** y Kali Linux.
+
+## Contacto
+
+- GitHub: [error447sec](https://github.com/error447sec)
+- X: [@error447](https://x.com/error447)
