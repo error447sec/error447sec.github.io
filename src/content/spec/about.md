@@ -18,4 +18,4 @@ Mi objetivo es empezar como **analista SOC N1** y, con el tiempo, crecer hacia e
 ## Contacto
 
 - GitHub: [error447sec](https://github.com/error447sec)
-- X: [@error447](https://x.com/error447)
+- X: [@error447_](https://x.com/error447_)
